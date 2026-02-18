@@ -278,6 +278,143 @@
       color: #555;
       margin-top: 20px;
     }
+
+    /* Mobile Responsive */
+    @media (max-width: 768px) {
+      .slide {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      h2 {
+        font-size: 1.6rem;
+        margin-bottom: 1rem;
+      }
+
+      p {
+        font-size: 1.1rem;
+      }
+
+      .big-message {
+        font-size: 1.8rem;
+      }
+
+      .tracks {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 25px;
+      }
+
+      .track {
+        width: 100%;
+        padding: 25px;
+      }
+
+      .track h3 {
+        font-size: 1.1rem;
+      }
+
+      .track p {
+        font-size: 0.95rem;
+      }
+
+      .stats {
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .stat .number {
+        font-size: 3rem;
+      }
+
+      .stat .label {
+        font-size: 0.85rem;
+      }
+
+      .partners {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-top: 25px;
+      }
+
+      .partner {
+        padding: 18px;
+      }
+
+      .partner-name {
+        font-size: 0.95rem;
+      }
+
+      .partner-role {
+        font-size: 0.8rem;
+      }
+
+      .quote {
+        font-size: 1.3rem;
+        padding-left: 20px;
+      }
+
+      .quote::before {
+        font-size: 4rem;
+        left: -5px;
+        top: -15px;
+      }
+
+      .attribution {
+        font-size: 0.95rem;
+      }
+
+      .nav {
+        bottom: 25px;
+      }
+
+      .nav-btn {
+        width: 44px;
+        height: 44px;
+      }
+
+      .logo {
+        bottom: 25px;
+        right: 20px;
+        font-size: 0.85rem;
+      }
+
+      .timeline-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+      }
+
+      .timeline-date {
+        width: auto;
+      }
+
+      .timeline-text {
+        font-size: 1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .big-message {
+        font-size: 1.5rem;
+      }
+
+      .partners {
+        grid-template-columns: 1fr;
+      }
+
+      .stat .number {
+        font-size: 2.5rem;
+      }
+    }
   </style>
 </head>
 <body>
